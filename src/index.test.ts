@@ -123,7 +123,7 @@ describe('Routing', () => {
   it('omits Sentry / GA script tags when no analytics IDs are configured', () => {
     // stage ships with empty sentryIds/gaIds; Layout must render no tags.
     const body = jsx(App, { env: 'stage', lat: '51.5', lng: '-0.12', v: 'testver' }).toString()
-    expect(body).not.toContain('sentry-cdn.com')
+    expect(body).not.toContain('js-sdk-loader')
     expect(body).not.toContain('googletagmanager.com')
   })
 

@@ -16,7 +16,7 @@ interface LayoutProps {
 // script tags go out. Populate sentryIds/gaIds (per env) to enable them.
 const sentryScript = (id?: string) =>
   id
-    ? html`<script src="https://js.sentry-cdn.com/${id}.min.js" crossorigin="anonymous"></script>`
+    ? html`<script src="https://sentry.srly.io/js-sdk-loader/${id}.min.js" crossorigin="anonymous"></script>`
     : ''
 
 // The bootstrap comes from the kit so `client_id` is pinned to the Screenly device id, making
