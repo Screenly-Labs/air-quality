@@ -5,7 +5,7 @@ import {
 import { Hono } from 'hono'
 import { cache } from 'hono/cache'
 import { logger } from 'hono/logger'
-import { serveStatic } from 'hono/cloudflare-workers'
+import { serveStatic } from '@hono/cloudflare-workers'
 import manifest from '__STATIC_CONTENT_MANIFEST'
 import App from './components/App'
 import air from './routes/air'
